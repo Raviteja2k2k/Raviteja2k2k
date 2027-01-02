@@ -163,6 +163,10 @@ flowchart LR
 - 🚀 [empire-os-reference-architecture v0.2.0](https://github.com/sterilefield/empire-os-reference-architecture/releases/tag/v0.2.0) · 2026-10-21
 - 🚀 [agent-governance-kit v0.1.0](https://github.com/sterilefield/agent-governance-kit/releases/tag/v0.1.0) · 2026-10-14
 
+**Recent open-source contributions**
+
+- 🤝 [docs(site): remove non-existent eval flags from CI integration guides](https://github.com/promptfoo/promptfoo/pull/11759) in **promptfoo/promptfoo** · 2027-01-01
+
 <sub>Updated automatically by GitHub Actions.</sub>
 <!-- LATEST:END -->
 
